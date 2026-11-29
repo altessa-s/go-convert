@@ -6,7 +6,7 @@ toolchain go1.27.4
 
 require (
 	github.com/altessa-s/go-atlas-core v0.5.0
-	github.com/altessa-s/go-convert v0.1.1
+	github.com/altessa-s/go-convert v0.1.2
 	github.com/stretchr/testify v1.12.1
 )
 
